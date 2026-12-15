@@ -223,3 +223,10 @@ body {
         width: 55%;
     }
 }
+.funnel-bar {
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.funnel-bar:hover {
+    transform: translateX(6px);
+    opacity: 0.95;
+}
