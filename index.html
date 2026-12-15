@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>Marketing Calculator</h2>
+
+            <div class="input-group">
+                <label for="language">Language</label>
+                <select id="language">
+                    <option value="English">English</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="currency">Currency</label>
+                <select id="currency">
+                    <option value="$">US Dollar ($)</option>
+                    <option value="€">Euro (€)</option>
+                    <option value="£">British Pound (£)</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="startDate">Campaign Start</label>
+                <input type="date" id="startDate" value="2026-05-06">
+            </div>
+
+            <div class="input-group">
+                <label for="endDate">Campaign End</label>
+                <input type="date" id="endDate" value="2026-11-04">
+            </div>
+
+            <div class="input-group">
+                <label for="totalRevenue">Total Revenue</label>
+                <input type="number" id="totalRevenue" value="10000" min="0">
+            </div>
+
+            <div class="input-group">
+                <label for="avgOrderValue">Avg. Order Value</label>
+                <input type="number" id="avgOrderValue" value="100" min="0.01" step="0.01">
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="top-header">
+                <h1>Marketing Performance Dashboard</h1>
+                <p>Analyze your campaign results</p>
+            </header>
+
+            <!-- Funnel Chart -->
+            <section class="funnel-section">
+                <h2>Marketing Funnel</h2>
+
+                <div class="funnel">
+                    <div class="funnel-bar prospects-bar">
+                        <span>Prospects</span>
+                        <strong id="chartProspects">1250</strong>
+                    </div>
+
+                    <div class="funnel-bar leads-bar">
+                        <span>Leads</span>
+                        <strong id="chartLeads">500</strong>
+                    </div>
+
+                    <div class="funnel-bar customers-bar">
+                        <span>Customers</span>
+                        <strong id="chartCustomers">10</strong>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Results Cards -->
+            <section class="results">
+                <div class="result-card">
+                    <h3>Prospects</h3>
+                    <p id="prospectsResult">1250</p>
+                </div>
+
+                <div class="result-card">
+                    <h3>Leads</h3>
+                    <p id="leadsResult">500</p>
+                </div>
+
+                <div class="result-card">
+                    <h3>Customers</h3>
+                    <p id="customersResult">100</p>
+                </div>
+            </section>
+
+            <!-- Response Rate Sliders -->
+            <section class="rates-section">
+                <h2>Campaign Response Rates</h2>
+
+                <div class="slider-group">
+                    <label for="leadRate">
+                        Lead Response Rate:
+                        <span id="leadRateValue">20%</span>
+                    </label>
+                    <input type="range" id="leadRate"
+                        min="1" max="100" value="20">
+                </div>
+
+                <div class="slider-group">
+                    <label for="prospectRate">
+                        Prospect Response Rate:
+                        <span id="prospectRateValue">40%</span>
+                    </label>
+                    <input type="range" id="prospectRate"
+                        min="1" max="100" value="40">
+                </div>
+            </section>
+
+            <div class="footer">
+                <p>Marketing Calculator | Campaign Analytics</p>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

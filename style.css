@@ -1,0 +1,225 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101820;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 300px;
+    background: #192630;
+    padding: 30px 24px;
+    border-right: 1px solid #34434e;
+}
+
+.sidebar h2 {
+    color: #9de56c;
+    font-size: 23px;
+    margin-bottom: 35px;
+}
+
+.input-group {
+    margin-bottom: 25px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 13px;
+    color: #b8c5cc;
+    margin-bottom: 9px;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 12px;
+    background: #263640;
+    color: white;
+    border: 1px solid #40515c;
+    border-radius: 7px;
+    outline: none;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    border-color: #9de56c;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    flex: 1;
+    padding: 35px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.top-header {
+    margin-bottom: 35px;
+}
+
+.top-header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.top-header p {
+    color: #9eabb3;
+    font-size: 14px;
+}
+
+/* FUNNEL SECTION */
+.funnel-section,
+.rates-section {
+    background: #192630;
+    border: 1px solid #34434e;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.funnel-section h2,
+.rates-section h2 {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.funnel {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.funnel-bar {
+    padding: 17px 20px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    min-width: 180px;
+}
+
+.prospects-bar {
+    width: 100%;
+    background: #647d8b;
+}
+
+.leads-bar {
+    width: 65%;
+    background: #388c91;
+}
+
+.customers-bar {
+    width: 35%;
+    background: #86c85b;
+    color: #142016;
+}
+
+/* RESULT CARDS */
+.results {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.result-card {
+    background: #192630;
+    border: 1px solid #34434e;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.result-card h3 {
+    font-size: 15px;
+    color: #aab8bf;
+    margin-bottom: 15px;
+}
+
+.result-card p {
+    font-size: 30px;
+    font-weight: bold;
+    color: #9de56c;
+}
+
+/* SLIDERS */
+.slider-group {
+    margin-bottom: 25px;
+}
+
+.slider-group:last-child {
+    margin-bottom: 0;
+}
+
+.slider-group label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.slider-group label span {
+    color: #9de56c;
+    font-weight: bold;
+}
+
+.slider-group input {
+    width: 100%;
+    accent-color: #9de56c;
+    cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    color: #7d8b93;
+    font-size: 12px;
+    padding: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 850px) {
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+    .results {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .top-header h1 {
+        font-size: 23px;
+    }
+
+    .leads-bar {
+        width: 75%;
+    }
+
+    .customers-bar {
+        width: 55%;
+    }
+}
