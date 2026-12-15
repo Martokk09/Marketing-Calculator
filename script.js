@@ -94,4 +94,4 @@ document.getElementById("resetBtn").addEventListener("click", () => {
     leadRateInput.value = 20;
     prospectRateInput.value = 40;
     calculateResults();
-});// temporary debug test
+});
