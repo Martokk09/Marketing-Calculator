@@ -88,3 +88,10 @@ const currencySelect = document.getElementById("currency");
 currencySelect.addEventListener("change", () => {
     document.title = `Marketing Calculator (${currencySelect.value})`;
 });
+document.getElementById("resetBtn").addEventListener("click", () => {
+    totalRevenueInput.value = 10000;
+    avgOrderValueInput.value = 100;
+    leadRateInput.value = 20;
+    prospectRateInput.value = 40;
+    calculateResults();
+});
