@@ -84,3 +84,7 @@ prospectRateInput.addEventListener("input", calculateResults);
 
 // CALCULATE WHEN PAGE LOADS
 calculateResults();
+const currencySelect = document.getElementById("currency");
+currencySelect.addEventListener("change", () => {
+    document.title = `Marketing Calculator (${currencySelect.value})`;
+});
